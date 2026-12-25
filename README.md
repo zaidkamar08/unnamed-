@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/zaidkamar08/unnamed-/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/zaidkamar08/unnamed-/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/zaidkamar08/unnamed-/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/zaidkamar08/unnamed-/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/zaidkamar08/unnamed-/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/zaidkamar08/unnamed-/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/zaidkamar08/unnamed-/tree/master/0057-insert-interval) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/zaidkamar08/unnamed-/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/zaidkamar08/unnamed-/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/zaidkamar08/unnamed-/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/zaidkamar08/unnamed-/tree/master/0078-subsets) |
 | [0282-expression-add-operators](https://github.com/zaidkamar08/unnamed-/tree/master/0282-expression-add-operators) |
 ## Matrix
@@ -721,4 +723,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/zaidkamar08/unnamed-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/zaidkamar08/unnamed-/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
