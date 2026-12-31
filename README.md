@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/zaidkamar08/unnamed-/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/zaidkamar08/unnamed-/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/zaidkamar08/unnamed-/tree/master/0057-insert-interval) |
+| [0074-search-a-2d-matrix](https://github.com/zaidkamar08/unnamed-/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/zaidkamar08/unnamed-/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/zaidkamar08/unnamed-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/zaidkamar08/unnamed-/tree/master/0085-maximal-rectangle) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/zaidkamar08/unnamed-/tree/master/0037-sudoku-solver) |
+| [0074-search-a-2d-matrix](https://github.com/zaidkamar08/unnamed-/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/zaidkamar08/unnamed-/tree/master/0085-maximal-rectangle) |
 | [1254-number-of-closed-islands](https://github.com/zaidkamar08/unnamed-/tree/master/1254-number-of-closed-islands) |
 | [1301-number-of-paths-with-max-score](https://github.com/zaidkamar08/unnamed-/tree/master/1301-number-of-paths-with-max-score) |
@@ -337,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/zaidkamar08/unnamed-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/zaidkamar08/unnamed-/tree/master/0035-search-insert-position) |
+| [0074-search-a-2d-matrix](https://github.com/zaidkamar08/unnamed-/tree/master/0074-search-a-2d-matrix) |
 | [0658-find-k-closest-elements](https://github.com/zaidkamar08/unnamed-/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/zaidkamar08/unnamed-/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/zaidkamar08/unnamed-/tree/master/1004-max-consecutive-ones-iii) |
