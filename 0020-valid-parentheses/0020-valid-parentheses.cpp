@@ -12,6 +12,7 @@ public:
                 st.pop();
                 if(s[i]==')'&&ch=='('||s[i]==']'&&ch=='['||s[i]=='}'&&ch=='{'){
                     
+                    
                 }
                 else{
                     return false;
@@ -21,4 +22,4 @@ public:
         }
         return st.empty();
     }
-};dddjdk
+};
